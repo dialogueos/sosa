@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="ogTitle ogDesc">
+  <title id="ogTitle">SanDiego.S.O.S.A — Soul Of Sacred Authority</title>
+  <desc id="ogDesc">Share card: doorway monogram, Soul Of Sacred Authority, SanDiego.S.O.S.A, Artist Entrepreneur Athlete Writer, Build Deliberately.</desc>
+  <!-- Open Graph / share card source · 1200×630 · NEW DRAFT 2026-12-26. PNG export: assets/og-card.png (1200×630). -->
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#c9a45c" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#c9a45c" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0d0c0a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0d0c0a"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <!-- inner hairline frame -->
+  <rect x="26" y="26" width="1148" height="578" fill="none" stroke="#c9a45c" stroke-opacity="0.30" stroke-width="1.5"/>
+  <!-- monogram, centered -->
+  <g transform="translate(538,54) scale(0.242)">
+    <rect x="8" y="8" width="496" height="496" rx="104" fill="#14120e"/>
+    <rect x="8.75" y="8.75" width="494.5" height="494.5" rx="103.25" fill="none" stroke="#c9a45c" stroke-opacity="0.38" stroke-width="4"/>
+    <path d="M146 420 V250 A110 110 0 0 1 366 250 V420" fill="none" stroke="#f4eee2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M297.3 255 A44 44 0 1 0 256 314 A44 44 0 1 1 214.7 373" fill="none" stroke="#f4eee2" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="256" cy="176" r="9" fill="#c9a45c"/>
+    <path d="M112 420 H400" fill="none" stroke="#c9a45c" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="600" y="268" text-anchor="middle" fill="#c9a45c" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="7.5">SOUL OF SACRED AUTHORITY</text>
+  <text x="600" y="372" text-anchor="middle" fill="#f4eee2" font-family="Georgia, 'Times New Roman', 'Noto Serif', serif" font-size="100">SanDiego<tspan fill="#c9a45c">.</tspan>S<tspan fill="#c9a45c">.</tspan>O<tspan fill="#c9a45c">.</tspan>S<tspan fill="#c9a45c">.</tspan>A</text>
+  <line x1="450" y1="414" x2="750" y2="414" stroke="#c9a45c" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="600" y="470" text-anchor="middle" fill="#c9c0ae" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="25" letter-spacing="3.2">Artist · Entrepreneur · Athlete · Writer</text>
+  <text x="600" y="548" text-anchor="middle" fill="#c9a45c" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="6">BUILD DELIBERATELY</text>
+</svg>
